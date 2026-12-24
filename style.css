@@ -1,0 +1,26 @@
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Judul utama */
+h1 {
+    color: #0755a5;
+    font-size: 36px;
+}
+
+/* Subjudul */
+h2 {
+    color: #333333;
+}
+
+/* Paragraf */
+p {
+    color: #555555;
+    font-size: 18px;
+    line-height: 1.6;
+}
